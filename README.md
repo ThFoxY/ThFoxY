@@ -35,7 +35,7 @@
 
 **Looking for:** an internship for **March** (or *end of February*), 14 to 16 weeks. *Feel free to DM for more details!*
 
-- **3rd-year IT student** majoring in developing apps (*web, desktop, mobile*), highest **GPA** *twice*, aiming to become an **IA engineer**
+- **3rd-year IT student** majoring in developing apps (*web, desktop, mobile*), highest **GPA** *twice*, aiming to become an **DevSecOps/AI Engineer**
 - I take initiative, lead teams and make numbers **valuable** and **meaningful**
 - I build **indie games**, write articles and win game jams — *eh, not always..*
 
