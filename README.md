@@ -93,14 +93,14 @@ Create all kinds of games directly in your favorite web browser, or use the **de
 
 ### [Astro-based Portfolio](https://github.com/ThFoxY/thfoxy.github.io) (NOW AVAILABLE 🎉)
 
-**Personal website with my projects and a blog.** Static site, deployed on GitHub Pages. It is also a way for me to get my hands on the **Astro framework**! *I'll write some interesting stuff here too..*
-
 <p>
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" alt="Astro" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-0F766E?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
+
+**Personal website with my projects and a blog.** Static site, deployed on GitHub Pages. It is also a way for me to get my hands on the **Astro framework**! *I'll write some interesting stuff here too..*
 
 ### [ROM RAG](https://github.com/Novachocolat/rom-rag-sae-but3) (repo initialized by [@Novachocolat](https://github.com/Novachocolat))
 
