@@ -42,8 +42,8 @@
 <p>
   <a href="https://thfoxy.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio%20(W.I.P)-ffffff?style=flat&logo=astro&logoColor=black" />
-      <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=astro&logoColor=white" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio%20%26%20Blog-ffffff?style=flat&logo=astro&logoColor=black" />
+      <img alt="Portfolio & Blog" src="https://img.shields.io/badge/Portfolio%20%26%20Blog-000000?style=flat&logo=astro&logoColor=white" />
     </picture>
   </a>
   <a href="https://www.linkedin.com/in/david-melocco-4ba965341/">
@@ -72,6 +72,36 @@
 
 ## ✨ You should check these out:
 
+### [Fennec](https://github.com/ThFoxY/fennec-wge) (work in progress <sub>hehe</sub>)
+
+<p>
+  <img src="https://img.shields.io/badge/Solid-4D83C0?style=flat&logo=solid&logoColor=white" alt="Solid" />
+  <img src="https://img.shields.io/badge/Rust-EF4A00?style=flat&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Tauri-F7BB2F?style=flat&logo=tauri&logoColor=white" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Node-73AA60?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/VitePress-9D54F7?style=flat&logo=vitepress&logoColor=white" alt="Vitepress" />
+  <img src="https://img.shields.io/badge/Vitest-6A961A?style=flat&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+**Fennec** (I love foxes 🦊) is a **web-based 2D game engine** (*for now*), designed for **game jammers**.
+
+Create all kinds of games directly in your favorite web browser, or use the **desktop version**, built with *Rust*. It aims to be fast, beginner-friendly, performance-oriented, and collaborative (native Git integration!). *Yes, it’s the game engine of my DREAMS 🙇‍♂️*
+
+*Oh and* <sub>it will be open-source and will welcome any extensions made to it!</sub> 🤫
+
+### [Astro-based Portfolio](https://github.com/ThFoxY/thfoxy.github.io) (NOW AVAILABLE 🎉)
+
+**Personal website with my projects and a blog.** Static site, deployed on GitHub Pages. It is also a way for me to get my hands on the **Astro framework**! *I'll write some interesting stuff here too..*
+
+<p>
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" alt="Astro" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F766E?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
 ### [ROM RAG](https://github.com/Novachocolat/rom-rag-sae-but3) (repo initialized by [@Novachocolat](https://github.com/Novachocolat))
 
 <p>
@@ -87,14 +117,3 @@
 
 **AI-powered ROM library manager, self-hosted.** It scans a local directory, identifies **ROMs** against **[No-Intro](https://datomatic.no-intro.org/index.php?page=download&s=64) databases**, and enriches unidentified ones with a **local Ollama inference server**.
 Collaborating with **3 amazing** people: I lead the team and handle the frontend, architecture decisions and documentation.
-
-### [Astro-based Portfolio](https://github.com/ThFoxY/thfoxy.github.io) (work in progress <sub>*hehe*</sub>)
-
-**Personal website with my projects and a blog.** Static site, deployed on GitHub Pages. It is also a way for me to get my hands on the **Astro framework**!
-
-<p>
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F766E?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
